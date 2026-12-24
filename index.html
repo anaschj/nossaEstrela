@@ -7,6 +7,14 @@
 <meta name="claude:search" content="Presente de Natal interativo: uma árvore com pisca-piscas, uma estrela e três presentes que abrem mensagens, contadores e um álbum de fotos.">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Dancing+Script:wght@500;700&family=Kalam&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<style>
+@media(max-width:515px){
+body{min-height:100svh}
+main:not([hidden]){min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:110px 16px 24px}
+.album{grid-template-columns:1fr 1fr}
+.polaroid:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 9px)}
+}
+</style>
 </head>
 <body>
 <canvas id="neve" aria-hidden="true"></canvas>
