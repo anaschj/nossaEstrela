@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nossa Estrela de Natal</title>
+<meta name="claude:search" content="Presente de Natal interativo: uma árvore com pisca-piscas, uma estrela e três presentes que abrem mensagens, contadores e um álbum de fotos.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Dancing+Script:wght@500;700&family=Kalam&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="neve" aria-hidden="true"></canvas>
+<form id="porta">
+  <h2>Tem um presente esperando por você</h2>
+  <label for="senha">Digite a senha para abrir</label>
+  <p>Dica: algo que nos representa</p>
+  <input id="senha" type="password" autocomplete="off" autocapitalize="none" required>
+  <button>Abrir presente</button>
+  <p id="erro" role="alert"></p>
+</form>
+<main hidden>
+  <h1 id="titulo"></h1>
+  <div class="cena">
+    <svg id="arvore" viewBox="0 0 400 500" aria-hidden="true"></svg>
+    <button id="estrela" aria-label="Abrir a nossa estrela">
+      <svg viewBox="-50 -50 100 100"><path d="M0-44 11-14 43-13 18 7 27 38 0 20-27 38-18 7-43-13-11-14Z"/></svg>
+    </button>
+    <div class="presentes">
+      <button class="presente p1" data-abre="carta" aria-label="Abrir o primeiro presente: uma cartinha"><i></i></button>
+      <button class="presente p2" data-abre="historia" aria-label="Abrir o segundo presente: nossa história"><i></i></button>
+      <button class="presente p3" data-abre="memorias" aria-label="Abrir o terceiro presente: nossas memórias"><i></i></button>
+    </div>
+  </div>
+  <p id="dica"></p>
+</main>
+<dialog id="modal"><button class="fechar" aria-label="Fechar e voltar à árvore">✕</button><div id="conteudo"></div></dialog>
+<dialog id="ampliada"><button class="fechar" aria-label="Fechar a foto">✕</button><figure><img alt="Foto nossa ampliada"><figcaption></figcaption></figure></dialog>
+<script src="cofre.js"></script>
+<script src="arvore.js"></script>
+<script src="senha.js"></script>
+<script src="neve.js"></script>
+</body>
+</html>
